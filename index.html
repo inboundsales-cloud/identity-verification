@@ -7,29 +7,46 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>オンライン本人確認</title>
 <style>
-:root{color-scheme:light;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:#243247;background:#f3f6f9}*{box-sizing:border-box}body{margin:0;line-height:1.8}header{background:#fff;border-bottom:1px solid #dce3eb}.header-inner{max-width:720px;margin:auto;padding:18px 24px;font-size:15px;font-weight:700;color:#203b59}main{max-width:720px;margin:0 auto;padding:32px 16px 48px}.card{background:#fff;border:1px solid #dce3eb;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(31,54,80,.05)}.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:700;color:#426580;margin:0 0 8px}h1{font-size:clamp(23px,5vw,30px);line-height:1.5;margin:0 0 14px;color:#18334f}p{margin:0 0 16px;font-size:15px}.guide{background:#f4f7fa;border-radius:10px;padding:16px 20px;margin:24px 0}.guide h2{font-size:15px;margin:0 0 8px}.guide ul{padding-left:1.3em;margin:0;font-size:14px}.guide li+li{margin-top:4px}.verification{margin-top:24px;padding-top:24px;border-top:1px solid #e2e8ef}.verification h2{font-size:18px;margin:0 0 12px}.note{font-size:13px;color:#526173;margin:24px 0 0}footer{text-align:center;color:#596a7b;font-size:12px;padding:0 16px 28px}@media(max-width:480px){.card{padding:22px 18px}main{padding-top:20px}.header-inner{padding:14px 18px}}
+body{margin:0;background:#f3f6f9}
+#er-page-header,#er-page-main,#er-page-footer{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:#243247}
+#er-page-header{background:#fff;border-bottom:1px solid #dce3eb}
+#er-page-header .er-header-inner{max-width:720px;margin:auto;padding:18px 24px;font-size:15px;font-weight:700;color:#203b59}
+#er-page-main{box-sizing:border-box;max-width:720px;margin:0 auto;padding:32px 16px 48px}
+#er-page-main .er-card{background:#fff;border:1px solid #dce3eb;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(31,54,80,.05)}
+#er-page-main .er-copy{margin:0 0 16px;font-size:15px;line-height:1.8}
+#er-page-main .er-eyebrow{font-size:12px;letter-spacing:.12em;font-weight:700;color:#426580;margin:0 0 8px}
+#page-title{font-size:clamp(23px,5vw,30px);line-height:1.5;margin:0 0 14px;color:#18334f}
+#er-page-main .er-guide{background:#f4f7fa;border-radius:10px;padding:16px 20px;margin:24px 0;line-height:1.8}
+#guide-title{font-size:15px;margin:0 0 8px}
+#er-page-main .er-guide>ul{padding-left:1.3em;margin:0;font-size:14px}
+#er-page-main .er-guide>ul>li+li{margin-top:4px}
+#er-page-main .er-verification{margin-top:24px;padding-top:24px;border-top:1px solid #e2e8ef;min-width:0}
+#verification-title{font-size:18px;margin:0 0 12px}
+#er-page-main .er-note{font-size:13px;color:#526173;margin:24px 0 0;line-height:1.8}
+#er-page-footer{text-align:center;color:#596a7b;font-size:12px;padding:0 16px 28px}
+@media(max-width:480px){#er-page-main{padding:20px 8px 32px}#er-page-main .er-card{padding:20px 10px}#er-page-header .er-header-inner{padding:14px 18px}}
 </style>
 </head>
 <body>
-<header><div class="header-inner">エスリードリアルティ オンライン本人確認窓口</div></header>
-<main>
-<section class="card" aria-labelledby="page-title">
-<p class="eyebrow">IDENTITY VERIFICATION</p>
+<div id="er-page-header"><div class="er-header-inner">エスリードリアルティ オンライン本人確認窓口</div></div>
+<div id="er-page-main">
+<section class="er-card" aria-labelledby="page-title">
+<p class="er-eyebrow">IDENTITY VERIFICATION</p>
 <h1 id="page-title">オンライン本人確認</h1>
-<p>お手続きに必要な本人確認を行います。以下のご案内をご確認のうえ、画面に沿ってお進みください。</p>
-<section class="guide" aria-labelledby="guide-title"><h2 id="guide-title">お手続きの前に</h2><ul><li>ご本人の有効な本人確認書類をご用意ください。</li><li>スマートフォンでのご利用を推奨します。</li><li>カメラの使用許可が求められた場合は、画面の案内に従ってください。</li></ul></section>
-<section class="verification" aria-labelledby="verification-title">
+<p class="er-copy">お手続きに必要な本人確認を行います。以下のご案内をご確認のうえ、画面に沿ってお進みください。</p>
+<section class="er-guide" aria-labelledby="guide-title"><h2 id="guide-title">お手続きの前に</h2><ul><li>ご本人の有効な本人確認書類をご用意ください。</li><li>スマートフォンでのご利用を推奨します。</li><li>カメラの使用許可が求められた場合は、画面の案内に従ってください。</li></ul></section>
+<section class="er-verification" aria-labelledby="verification-title">
 <h2 id="verification-title">本人確認のお手続き</h2>
-<p>表示される本人確認画面の案内に従って操作してください。</p>
+<p class="er-copy">表示される本人確認画面の案内に従って操作してください。</p>
 <!-- ProTech ID Checker 管理画面の XPATH に //*[@id="ekyc-container"] を設定 -->
 <div id="ekyc-container"></div>
 <noscript><p>本人確認にはJavaScriptを有効にする必要があります。</p></noscript>
 </section>
-<p class="note">本人確認画面が表示されない場合や、お手続きが進まない場合は、弊社担当者までお問い合わせください。</p>
+<p class="er-note">本人確認画面が表示されない場合や、お手続きが進まない場合は、弊社担当者までお問い合わせください。</p>
 <!-- 公開前に自社のプライバシーポリシーへのリンクを設置してください -->
 </section>
-</main>
-<footer>オンライン本人確認窓口</footer>
+</div>
+<div id="er-page-footer">オンライン本人確認窓口</div>
 <script charset='utf-8' src='https://app.protechidchecker.com/apps/org6348'></script>
 </body>
 </html>
